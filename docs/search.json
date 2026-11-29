@@ -2,7 +2,7 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Quarto Template",
+    "title": "Buku Statistika",
     "section": "",
     "text": "Kata Pengantar\nPuji dan syukur saya panjatkan ke hadirat Tuhan Yang Maha Esa karena atas rahmat dan karunia-Nya, saya dapat menyelesaikan penyusunan eBook “Quarto Template” ini dengan baik. eBook ini dibuat sebagai bagian dari proses pembelajaran dan pengembangan keterampilan dalam menggunakan Quarto, khususnya untuk menyusun dokumen akademik secara terstruktur, menarik, dan profesional.\nQuarto merupakan perangkat open-source scientific and technical publishing yang dapat digunakan untuk menggabungkan teks, kode pemrograman, tabel, grafik, visualisasi data, serta berbagai elemen lainnya dalam satu dokumen. Dengan menggunakan Quarto, pengguna dapat membuat berbagai jenis dokumen dalam format HTML, PDF, Microsoft Word, dan format publikasi lainnya.\nDalam penyusunan eBook ini, saya mempelajari berbagai fitur Quarto, mulai dari pengenalan struktur dokumen, penggunaan Markdown, pengaturan format dan tampilan, penambahan gambar, pembuatan tabel, penggunaan kode pemrograman, hingga proses rendering untuk menghasilkan dokumen yang siap dibaca dan digunakan.\nPembuatan eBook ini juga menjadi kesempatan bagi saya untuk meningkatkan pemahaman mengenai teknologi dokumentasi digital serta mengembangkan kemampuan dalam menyajikan informasi secara sistematis. Materi yang disusun diharapkan dapat menjadi referensi pembelajaran bagi mahasiswa maupun pembaca yang ingin mengenal dan mempelajari penggunaan Quarto.\nSaya menyadari bahwa dalam proses pembuatan eBook ini masih terdapat kekurangan, baik dari segi penulisan, penyusunan materi, maupun tampilan dokumen. Oleh karena itu, saya sangat mengharapkan kritik dan saran yang membangun agar hasil karya ini dapat menjadi lebih baik pada kesempatan berikutnya.\nAkhir kata, saya berharap eBook ini dapat memberikan manfaat, menambah wawasan, serta membantu pembaca dalam memahami penggunaan Quarto sebagai salah satu alat untuk membuat dokumen digital dan laporan akademik.\nMuhammad Fathir Firdaus Mahasiswa Program Studi Sains Data Institut Teknologi Sains Bandung (ITSB)",
     "crumbs": [
@@ -12,7 +12,7 @@
   {
     "objectID": "index.html#penulis",
     "href": "index.html#penulis",
-    "title": "Quarto Template",
+    "title": "Buku Statistika",
     "section": "Penulis",
     "text": "Penulis\nMuhammad Fathir Firdaus merupakan mahasiswa Program Studi Sains Data di Institut Teknologi Sains Bandung (ITSB). saya memiliki ketertarikan dalam bidang teknologi, statistika, pengolahan data, dan pemrograman komputer.\nSebagai mahasiswa Sains Data, saya terus berusaha mengembangkan pengetahuan dan keterampilan dalam memahami serta menerapkan berbagai teknologi yang mendukung kegiatan akademik, khususnya dalam pengolahan, analisis, dan penyajian data.\nPembuatan eBook “Quarto Template” merupakan salah satu bentuk pembelajaran dalam memanfaatkan Quarto untuk menyusun dokumen digital. Melalui proyek ini, saya mempelajari penggunaan Markdown, pengaturan format dokumen, penambahan gambar, pembuatan tabel, integrasi kode pemrograman, serta proses rendering dokumen.\nsaya berharap pengalaman dalam membuat eBook ini dapat meningkatkan kemampuan akademik, kreativitas, dan pemahaman mengenai penggunaan teknologi digital, khususnya dalam mendukung kegiatan perkuliahan di bidang Sains Data.",
     "crumbs": [
@@ -22,7 +22,7 @@
   {
     "objectID": "index.html#ucapan-terima-kasih",
     "href": "index.html#ucapan-terima-kasih",
-    "title": "Quarto Template",
+    "title": "Buku Statistika",
     "section": "Ucapan Terima Kasih",
     "text": "Ucapan Terima Kasih\nDalam proses pembuatan eBook “Quarto Template” ini, saya menyadari bahwa penyelesaiannya tidak terlepas dari dukungan, bantuan, dan motivasi dari berbagai pihak. Oleh karena itu, saya ingin menyampaikan terima kasih kepada:\nTuhan Yang Maha Esa, atas rahmat dan karunia-Nya sehingga proses pembuatan eBook ini dapat berjalan dengan baik.\nOrang Tua dan Keluarga, yang selalu memberikan doa, dukungan, serta semangat selama menjalani pendidikan.\nDosen dan Tenaga Pengajar ITSB, yang telah memberikan ilmu pengetahuan, arahan, dan bimbingan selama proses perkuliahan.\nTeman-teman Mahasiswa, yang telah memberikan dukungan dan semangat dalam proses belajar.\nInstitut Teknologi Sains Bandung (ITSB), yang telah menjadi tempat bagi saya untuk memperoleh ilmu pengetahuan dan mengembangkan kemampuan akademik.\nSaya berharap eBook ini dapat menjadi hasil pembelajaran yang bermanfaat serta memberikan tambahan wawasan bagi pembaca mengenai penggunaan Quarto dalam pembuatan dokumen digital.\nSemoga karya sederhana ini dapat memberikan manfaat bagi siapa saja yang membacanya.",
     "crumbs": [
@@ -32,7 +32,7 @@
   {
     "objectID": "index.html#masukan-saran",
     "href": "index.html#masukan-saran",
-    "title": "Quarto Template",
+    "title": "Buku Statistika",
     "section": "Masukan & Saran",
     "text": "Masukan & Saran\nSaya menyadari bahwa eBook “Quarto Template” ini masih memiliki kekurangan dan memerlukan penyempurnaan. Oleh karena itu, saya sangat terbuka terhadap kritik, saran, serta masukan dari para pembaca agar eBook ini dapat dikembangkan menjadi lebih baik.\nMasukan dari pembaca sangat berarti bagi saya sebagai bahan evaluasi dan pembelajaran untuk meningkatkan kemampuan dalam menyusun dokumen digital menggunakan Quarto.\nBagi pembaca yang ingin memberikan kritik, saran, atau tanggapan mengenai eBook ini, dapat menyampaikannya melalui komunikasi secara langsung kepada penulis.\nTerima kasih telah membaca eBook ini. Semoga materi yang disajikan dapat memberikan manfaat dan membantu pembaca dalam mempelajari serta menggunakan Quarto.\nPenulis: Muhammad Fathir Firdaus\nProgram Studi: Sains Data\nInstitusi: Institut Teknologi Sains Bandung (ITSB)",
     "crumbs": [

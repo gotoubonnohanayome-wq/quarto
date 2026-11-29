@@ -8,7 +8,7 @@ project:
     - assets/epub-reader.js
 
 book:
-  title: "Quarto Template"
+  title: "Buku Statistika"
   author: "Muhammad Fathir Firdaus"
   date: today
   description: "Deskripsi singkat tentang buku"
