@@ -121,7 +121,7 @@ repo-url: https://github.com/USERNAME/REPOSITORY
 Contoh:
 
 ```yaml
-repo-url: https://github.com/pakardata1/ebook-template-quarto.git
+repo-url: https://github.com/gotoubonnohanayome-wq/quarto.git
 ```
 
 Ganti `USERNAME` dengan nama akun GitHub dan `REPOSITORY` dengan nama repositori yang digunakan.
@@ -147,7 +147,7 @@ git init
 git add .
 git commit -m "Initial Quarto book project"
 git branch -M main
-git remote add origin https://github.com/pakardata1/ebook-template-quarto.git
+git remote add origin https://github.com/gotoubonnohanayome-wq/quarto.git.git
 git push -u origin main
 ```
 
